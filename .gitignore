@@ -1,3 +1,79 @@
-/.DS_Store
-.claude/
+# ───── macOS ─────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+Icon
 
+# ───── Windows ─────
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ───── Linux ─────
+*~
+.directory
+.Trash-*
+
+# ───── JetBrains IDEs (IntelliJ, PyCharm, CLion, etc.) ─────
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ───── VS Code ─────
+.vscode/
+*.code-workspace
+
+# ───── Eclipse ─────
+.project
+.classpath
+.settings/
+
+# ───── Vim / Emacs ─────
+*.swp
+*.swo
+\#*\#
+.\#*
+
+# ───── Temporary / log / backup files ─────
+*.log
+*.tmp
+*.temp
+*.bak
+*.cache
+*.pid
+*.seed
+
+# ───── Build / output directories ─────
+target/
+build/
+dist/
+out/
+bin/
+obj/
+
+# ───── Language-specific compiled files ─────
+*.class
+*.o
+*.pyc
+__pycache__/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# ───── Dependencies / environments ─────
+node_modules/
+.venv/
+venv/
+env/
+
+# ───── Secrets / env files ─────
+.env
+.env.local
